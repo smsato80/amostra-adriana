@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Adriana Matsumoto | Unhas de gel em Komaki, Aichi</title>
+<meta name="description" content="Adriana Matsumoto Nail Designer: manicure, pedicure, esmaltação e alongamento de gel em Komaki, Aichi, desde 2008. Atendimento em português, com hora marcada.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Archivo:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+/* Sistema: escala tipográfica 16px × 1.25 */
+--paper: oklch(0.98 0.006 55);
+--paper-soft: oklch(0.945 0.012 50);
+--ink: oklch(0.25 0.012 35);
+--ink-soft: oklch(0.47 0.015 35);
+--brand: oklch(0.64 0.165 6);
+--brand-d: oklch(0.49 0.145 6);
+--deep: oklch(0.21 0.012 35);
+--wa: oklch(0.55 0.13 150);
+--fs-base: 16px;
+--fs-s: calc(var(--fs-base) * 0.8);
+--fs-m: var(--fs-base);
+--fs-l: calc(var(--fs-base) * 1.25);
+--fs-xl: calc(var(--fs-base) * 1.563);
+--fs-2xl:calc(var(--fs-base) * 1.953);
+--fs-hero: clamp(2.2rem, 10.5vw, 3.9rem);
+--radius: 6px;
+--radius-pill: 999px;
+--pad-x: clamp(20px, 5.5vw, 40px);
+--font-display: "Playfair Display", serif;
+--font-body: "Archivo", sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font-family:var(--font-body);font-size:var(--fs-m);line-height:1.75;-webkit-font-smoothing:antialiased}
+img{display:block;max-width:100%}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--brand-d);outline-offset:3px}
+
+/* HERO */
+.hero{background:var(--paper)}
+.hero-photo{height:min(46vh,460px);overflow:hidden}
+.hero-photo img{width:100%;height:100%;object-fit:cover;object-position:center 42%;animation:heroIn 1.1s ease-out both}
+@keyframes heroIn{from{opacity:0;transform:scale(1.04)}to{opacity:1;transform:scale(1)}}
+.hero-body{padding:28px var(--pad-x) 42px;max-width:760px}
+.brand-row{display:flex;align-items:baseline;gap:14px;margin-bottom:18px}
+.brand-row .brand-name{font-family:var(--font-display);font-weight:700;font-size:var(--fs-xl);color:var(--ink)}
+.brand-row .brand-name small{display:block;font-family:var(--font-body);font-weight:700;font-size:var(--fs-s);letter-spacing:.3em;color:var(--brand-d)}
+.hero-place{font-size:var(--fs-s);letter-spacing:.12em;color:var(--ink-soft);border-left:3px solid var(--brand);padding-left:10px;margin-bottom:18px}
+.hero h1{font-family:var(--font-display);font-weight:700;font-size:var(--fs-hero);line-height:1.14;color:var(--ink)}
+.hero h1 .hl{color:var(--brand-d)}
+.hero-sub{margin-top:14px;font-size:var(--fs-m);color:var(--ink);max-width:34em}
+.hero-fact{margin-top:16px;font-size:var(--fs-m);color:var(--ink-soft)}
+.hero-fact strong{font-family:var(--font-display);font-size:var(--fs-2xl);color:var(--brand-d)}
+.hero-cta{margin-top:22px;display:flex;flex-direction:column;gap:12px;max-width:420px}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:14px 22px;border-radius:var(--radius-pill);font-weight:700;font-size:var(--fs-m);text-decoration:none;text-align:center;transition:transform.18s ease,background-color.18s ease}
+.btn:hover{transform:translateY(-1px)}
+.btn:active{transform:translateY(1px)}
+.btn-main{background:var(--wa);color:oklch(0.99 0 0)}
+.btn-brand{background:var(--brand);color:oklch(0.99 0 0)}
+.btn-ghost{background:transparent;color:var(--ink);border:1.5px solid var(--brand-d)}
+.btn-dark{background:var(--deep);color:var(--paper)}
+
+/* SEÇÕES */
+section{padding:64px var(--pad-x);max-width:860px;margin:0 auto}
+.sec-head{margin-bottom:30px}
+.sec-head h2{font-family:var(--font-display);font-weight:700;font-size:var(--fs-2xl);line-height:1.2;color:var(--ink)}
+.sec-head p{margin-top:10px;color:var(--ink-soft);max-width:36em}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gallery figure{overflow:hidden;border-radius:var(--radius)}
+.gallery img{width:100%;height:100%;aspect-ratio:1/1;object-fit:cover;transition:transform.35s ease}
+.gallery figure:hover img{transform:scale(1.03)}
+.gallery .wide{grid-column:1 / -1}
+.gallery .wide img{aspect-ratio:4/3}
+.sec-photo{margin-top:28px;overflow:hidden;border-radius:var(--radius)}
+.sec-photo img{width:100%;aspect-ratio:4/3;object-fit:cover;transition:transform.35s ease}
+.sec-photo:hover img{transform:scale(1.02)}
+
+/* Lista editorial */
+.care-list{border-top:1.5px solid var(--brand-d)}
+.care-item{display:grid;grid-template-columns:auto 1fr;gap:6px 20px;padding:26px 2px;border-bottom:1px solid oklch(0.9 0.01 55)}
+.care-item .num{font-family:var(--font-display);font-size:var(--fs-xl);color:var(--brand-d);line-height:1.3}
+.care-item h3{font-size:var(--fs-l);font-weight:700;color:var(--ink);line-height:1.4}
+.care-item p{grid-column:2;color:var(--ink-soft);max-width:38em}
+
+/* Tabela de preços */
+.price-list{border-top:1.5px solid var(--brand-d)}
+.price-row{display:grid;grid-template-columns:1fr auto;gap:4px 16px;padding:18px 2px;border-bottom:1px solid oklch(0.9 0.01 55)}
+.price-row h3{font-size:var(--fs-m);font-weight:700;color:var(--ink);line-height:1.45}
+.price-row .desc{grid-column:1;color:var(--ink-soft);font-size:var(--fs-s);line-height:1.6}
+.price-row .val{font-family:var(--font-display);font-weight:700;font-size:var(--fs-l);color:var(--brand-d);white-space:nowrap}
+.price-row .dur{grid-column:2;text-align:right;color:var(--ink-soft);font-size:var(--fs-s)}
+.price-note{margin-top:22px;color:var(--ink-soft);max-width:38em}
+.price-note strong{color:var(--ink)}
+
+/* Info */
+.info-list{display:grid;gap:0;border-top:1.5px solid var(--brand-d)}
+.info-row{display:grid;grid-template-columns:110px 1fr;gap:14px;padding:16px 2px;border-bottom:1px solid oklch(0.9 0.01 55)}
+.info-row dt{font-weight:700;color:var(--brand-d)}
+.info-row dd{color:var(--ink)}
+.info-row a{text-decoration:none;font-weight:700;background-image:linear-gradient(currentColor,currentColor);background-size:0% 1.5px;background-repeat:no-repeat;background-position:left bottom;transition:background-size.25s ease}
+.info-row a:hover{background-size:100% 1.5px}
+
+/* Fechamento */
+.closing{background:var(--paper-soft);max-width:none;padding:60px var(--pad-x) 66px;text-align:center}
+.closing img{width:min(300px,70vw);margin:0 auto 8px}
+.closing h2{font-family:var(--font-display);font-weight:700;font-size:var(--fs-2xl);line-height:1.25;color:var(--ink);max-width:22em;margin:14px auto 0}
+.closing p{margin:14px auto 0;color:var(--ink-soft);max-width:34em}
+.closing-cta{margin:28px auto 0;display:flex;flex-direction:column;gap:12px;max-width:420px}
+
+footer{padding:30px var(--pad-x) 40px;text-align:center;font-size:var(--fs-s);color:var(--ink-soft);line-height:2}
+footer .credit{border-top:1px solid oklch(0.9 0.01 55);padding-top:20px}
+
+@media (prefers-reduced-motion: reduce){
+*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<header class="hero">
+<div class="hero-photo">
+<img src="fotos/esmaltacao.jpg" alt="Adriana aplicando esmaltação em gel nas unhas de uma cliente (foto da página oficial de agendamento dela)" fetchpriority="high">
+</div>
+<div class="hero-body">
+<div class="brand-row">
+<div class="brand-name">Adriana Matsumoto<small>NAIL DESIGNER</small></div>
+</div>
+<p class="hero-place">KOMAKI · AICHI · ATENDIMENTO EM PORTUGUÊS</p>
+<h1>Unhas de gel em <span class="hl">Komaki</span></h1>
+<p class="hero-sub">Manicure, pedicure e alongamento com a Adriana Matsumoto, brasileira que cuida de unhas em Komaki. Atendimento individual, com hora marcada, do seu jeito.</p>
+<p class="hero-fact"><strong>DESDE 2008</strong> fazendo unhas, com clientes que voltam todo mês</p>
+<div class="hero-cta">
+<a class="btn btn-main" href="https://wa.me/819063980974">Agendar pelo WhatsApp</a>
+<a class="btn btn-ghost" href="https://www.instagram.com/adrianalashnail/">Ver a Adriana no Instagram</a>
+</div>
+</div>
+</header>
+
+<!-- O QUE FAZ -->
+<section>
+<div class="sec-head">
+<h2>O que a Adriana faz</h2>
+<p>Ela trabalha sozinha e atende uma cliente por vez. É o cuidado de salão de bairro, com a técnica de quem se especializou em gel.</p>
+</div>
+<div class="care-list">
+<div class="care-item">
+<span class="num">1</span>
+<h3>Gel e alongamento</h3>
+<p>Esmaltação em gel, alongamento de gel e de acrílico, manutenção e remoção. A especialidade dela desde que se especializou, depois de começar na manicure tradicional.</p>
+</div>
+<div class="care-item">
+<span class="num">2</span>
+<h3>Plástica dos pés sem corte</h3>
+<p>Tratamento que remove a pele dura da sola dos pés sem material perfurocortante. Tira só a pele morta, sem agredir a pele, e trata também com esfoliação.</p>
+</div>
+<div class="care-item">
+<span class="num">3</span>
+<h3>Manicure e pedicure tradicional</h3>
+<p>O cuidado de sempre, bem feito: cortar, lixar, cutilagem, hidratação e esmaltação, nas mãos e nos pés.</p>
+</div>
+</div>
+<figure class="sec-photo"><img src="fotos/alongamento.jpg" alt="Aplicação de gel com pincel sobre molde, durante um alongamento (foto da página oficial de agendamento dela)"></figure>
+</section>
+
+<!-- GALERIA -->
+<section>
+<div class="sec-head">
+<h2>O trabalho dela</h2>
+<p>Fotos do portfólio da Adriana, da página de agendamento dela. Unha pronta, unha sendo feita e o cuidado com os pés.</p>
+</div>
+<div class="gallery">
+<figure class="wide"><img src="fotos/manicure.jpg" alt="Unhas amendoadas em tom nude prontas, segurando o vidro de esmalte (foto do portfólio dela)"></figure>
+<figure><img src="fotos/remocao-alongamento.jpg" alt="Remoção de alongamento com lixa elétrica (foto do portfólio dela)"></figure>
+<figure><img src="fotos/manicure-pedicure.jpg" alt="Mãos e pés com a mesma nail art branca com flor (foto do portfólio dela)"></figure>
+<figure><img src="fotos/pedicure-gel.jpg" alt="Esmaltação dos pés durante uma pedicure (foto do portfólio dela)"></figure>
+<figure><img src="fotos/pedicure-plastica.jpg" alt="Tratamento de plástica dos pés sendo feito (foto do portfólio dela)"></figure>
+</div>
+</section>
+
+<!-- PREÇOS -->
+<section>
+<div class="sec-head">
+<h2>Serviços e preços</h2>
+<p>Tabela dela, igual à da página de agendamento. Decoração de unha é cobrada à parte, combinada na hora.</p>
+</div>
+<div class="price-list">
+<div class="price-row"><h3>Alongamento de Gel</h3><span class="val">¥8,000</span><p class="desc">Inclui cutilagem e esmaltação em gel ou comum.</p><span class="dur">180 min</span></div>
+<div class="price-row"><h3>Manutenção de Alongamento</h3><span class="val">¥6,000</span><p class="desc">Inclui cutilagem e esmaltação em gel ou comum, sem decoração.</p><span class="dur">180 min</span></div>
+<div class="price-row"><h3>Pedicure em Gel</h3><span class="val">¥4,800</span><p class="desc">Cortar e lixar, cutilagem, esfoliar ou lixar a sola, hidratação e esmaltação em gel (1 cor).</p><span class="dur">90 min</span></div>
+<div class="price-row"><h3>Esmaltação de Gel</h3><span class="val">¥4,500</span><p class="desc">Inclui cutilagem e esmaltação com 1 cor. Francesinha e ombré contam como decoração.</p><span class="dur">90 min</span></div>
+<div class="price-row"><h3>Manicure e Pedicure (comum)</h3><span class="val">¥4,500</span><p class="desc">Os dois com esmalte comum. Inclui cutilagem e esfoliar ou lixar os pés.</p><span class="dur">60 min</span></div>
+<div class="price-row"><h3>Pedicure + Plástica dos Pés</h3><span class="val">¥3,300</span><p class="desc">Pedicure com esmaltação comum e o tratamento da sola, sem material perfurocortante.</p><span class="dur">90 min</span></div>
+<div class="price-row"><h3>Manicure Comum</h3><span class="val">¥2,500</span><p class="desc">Cortar, lixar, cutilagem, hidratação e esmaltação (1 cor).</p><span class="dur">60 min</span></div>
+<div class="price-row"><h3>Pedicure</h3><span class="val">¥2,500</span><p class="desc">Cortar e lixar, cutilagem, esfoliar ou lixar a sola, hidratação e esmaltação (1 cor).</p><span class="dur">60 min</span></div>
+<div class="price-row"><h3>Remoção de Alongamento</h3><span class="val">¥2,500</span><p class="desc">Só a remoção do alongamento.</p><span class="dur">60 min</span></div>
+<div class="price-row"><h3>Plástica dos Pés</h3><span class="val">¥2,000</span><p class="desc">Tratamento pra tirar a pele dura da sola dos pés. Em casos mais graves, pode precisar de mais de uma sessão.</p><span class="dur">60 min</span></div>
+<div class="price-row"><h3>Remoção de Esmaltação de Gel</h3><span class="val">¥2,000</span><p class="desc">Lixar a unha e passar base fortalecedora.</p><span class="dur">40 min</span></div>
+</div>
+<p class="price-note"><strong>Combinando, sai mais barato:</strong> manicure junto com pedicure economiza ¥500 no pagamento no local; pedicure com plástica dos pés economiza ¥1.200; e quem remove a esmaltação de gel e já faz uma nova não paga a remoção.</p>
+<div class="hero-cta" style="margin-top:26px">
+<a class="btn btn-main" href="https://wa.me/819063980974">Marcar meu horário no WhatsApp</a>
+<a class="btn btn-ghost" href="https://amnaildesigner.simplybook.asia/">Agendar pela página dela</a>
+</div>
+</section>
+
+<!-- DETALHES (ilustrativas) -->
+<section>
+<div class="sec-head">
+<h2>Cor é com você</h2>
+<p>A esmaltação em gel e a comum incluem 1 cor. As fotos desta seção são ilustrativas; as cores e o trabalho da Adriana, você vê nas fotos acima e no Instagram dela.</p>
+</div>
+<div class="gallery">
+<figure><img src="fotos/ilustrativa-maos.jpg" alt="Aplicação de esmalte rosa em unhas naturais (foto ilustrativa)"></figure>
+<figure><img src="fotos/ilustrativa-esmaltes.jpg" alt="Vidros de esmalte coloridos (foto ilustrativa)"></figure>
+</div>
+</section>
+
+<!-- INFO -->
+<section>
+<div class="sec-head">
+<h2>Informações</h2>
+</div>
+<dl class="info-list">
+<div class="info-row"><dt>WhatsApp</dt><dd><a href="https://wa.me/819063980974">090-6398-0974</a></dd></div>
+<div class="info-row"><dt>Instagram</dt><dd><a href="https://www.instagram.com/adrianalashnail/">@adrianalashnail</a></dd></div>
+<div class="info-row"><dt>Endereço</dt><dd>Shinmachi 2-85, Komaki, Aichi</dd></div>
+<div class="info-row"><dt>Horários</dt><dd>Segunda, quinta, sexta e sábado, das 8h às 19h. Terça, quarta e domingo, fechado.</dd></div>
+<div class="info-row"><dt>Local</dt><dd>Estacionamento no local</dd></div>
+<div class="info-row"><dt>Atendimento</dt><dd>Individual, com hora marcada, em português</dd></div>
+</dl>
+</section>
+
+<!-- FECHAMENTO -->
+<div class="closing">
+<img src="fotos/logo.png" alt="Logo AM, Adriana Matsumoto Nail Designer">
+<h2>Suas unhas cuidadas por quem faz isso desde 2008</h2>
+<p>Chama a Adriana no WhatsApp, escolhe o serviço e marca seu horário em Komaki.</p>
+<div class="closing-cta">
+<a class="btn btn-main" href="https://wa.me/819063980974">Chamar a Adriana no WhatsApp</a>
+<a class="btn btn-brand" href="https://www.instagram.com/adrianalashnail/">Seguir @adrianalashnail</a>
+</div>
+</div>
+
+<footer>
+<div class="credit">
+Fotos do trabalho: portfólio da Adriana na página oficial de agendamento dela (amnaildesigner.simplybook.asia). Fotos da seção de cores: ilustrativas (Unsplash).<br>
+Esta página é uma amostra criada pela SatoTech.
+</div>
+<div class="selo-site-demonstrativo" role="note" style="box-sizing:border-box;width:100%;margin-top:14px;padding:12px 18px 14px;border-top:1px solid rgba(128,128,128,.35);text-align:center;font-size:12px;line-height:1.7;letter-spacing:.03em;opacity:.85;">Site demonstrativo criado pela SatoTech. Esta não é a página oficial da loja.<br>「SatoTechが作成したデモサイトです。店舗の公式サイトではありません。」</div>
+</footer>
+
+</body>
+</html>
