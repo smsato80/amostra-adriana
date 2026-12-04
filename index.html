@@ -117,6 +117,29 @@ footer .credit{border-top:1px solid oklch(0.9 0.01 55);padding-top:20px}
 *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
 </style>
+
+<style>
+/* KIT DE IMPACTO SatoTech — camada de movimento (sem alteracao de conteudo) */
+@keyframes kitHeroUp{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:translateY(0)}}
+.hero-body>*{animation:kitHeroUp .7s ease both}
+.hero-body>*:nth-child(1){animation-delay:0s}
+.hero-body>*:nth-child(2){animation-delay:.09s}
+.hero-body>*:nth-child(3){animation-delay:.18s}
+.hero-body>*:nth-child(4){animation-delay:.27s}
+.hero-body>*:nth-child(5){animation-delay:.36s}
+.hero-body>*:nth-child(6){animation-delay:.45s}
+.rv{opacity:0;transform:translateY(18px);transition:opacity .7s ease,transform .7s ease}
+.rv.rv-in{opacity:1;transform:translateY(0)}
+.btn-main,.btn-brand{position:relative;overflow:hidden}
+.btn-main::after,.btn-brand::after{content:"";position:absolute;top:0;left:-80%;width:50%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.45),transparent);transform:skewX(-20deg);transition:left .6s ease;pointer-events:none}
+.btn-main:hover::after,.btn-brand:hover::after{left:130%}
+.btn:active{transform:translateY(1px) scale(.98)}
+@media (prefers-reduced-motion: reduce){
+.hero-body>*{animation:none!important}
+.rv{opacity:1!important;transform:none!important;transition:none!important}
+.btn-main::after,.btn-brand::after{display:none!important}
+}
+</style>
 </head>
 <body>
 
@@ -253,5 +276,41 @@ Esta página é uma amostra criada pela SatoTech.
 <div class="selo-site-demonstrativo" role="note" style="box-sizing:border-box;width:100%;margin-top:14px;padding:12px 18px 14px;border-top:1px solid rgba(128,128,128,.35);text-align:center;font-size:12px;line-height:1.7;letter-spacing:.03em;opacity:.85;">Site demonstrativo criado pela SatoTech. Esta não é a página oficial da loja.<br>「SatoTechが作成したデモサイトです。店舗の公式サイトではありません。」</div>
 </footer>
 
+
+<script>
+(function(){
+var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+if(reduce || !('IntersectionObserver' in window)) return;
+var targets = document.querySelectorAll('section .sec-head, section .care-list, section .gallery, section .sec-photo, section .price-list, section .price-note, section .info-list, section .hero-cta, .closing > *');
+targets.forEach(function(el){ el.classList.add('rv'); });
+var io = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('rv-in'); io.unobserve(e.target); } });
+},{threshold:0.15});
+targets.forEach(function(el){ io.observe(el); });
+function animateCount(el){
+  var original = el.textContent.trim();
+  var digits = original.replace(/[^\d]/g,'');
+  if(!digits) return;
+  var end = parseInt(digits,10);
+  var isPrice = original.indexOf('\u00a5') !== -1;
+  var suffix = isPrice ? '' : original.replace(/[\d,\s\u00a5]/g,'');
+  var dur = 900, start = null;
+  function step(ts){
+    if(!start) start = ts;
+    var p = Math.min((ts-start)/dur, 1);
+    var eased = 1 - Math.pow(1-p, 3);
+    var val = Math.round(end * eased);
+    el.textContent = (isPrice ? '\u00a5' : '') + val.toLocaleString('en-US') + (suffix ? ' ' + suffix : '');
+    if(p < 1) requestAnimationFrame(step); else el.textContent = original;
+  }
+  requestAnimationFrame(step);
+}
+var counters = document.querySelectorAll('.price-row .val, .price-row .dur');
+var io2 = new IntersectionObserver(function(entries){
+  entries.forEach(function(e){ if(e.isIntersecting){ animateCount(e.target); io2.unobserve(e.target); } });
+},{threshold:0.15});
+counters.forEach(function(el){ io2.observe(el); });
+})();
+</script>
 </body>
 </html>
